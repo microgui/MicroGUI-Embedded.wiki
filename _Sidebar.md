@@ -1,5 +1,6 @@
-# Introduction
+# Home
 
+### [Introduction](https://github.com/microgui/MicroGUI-Embedded/wiki/Home#introduction)
 
 # Documentation
 
