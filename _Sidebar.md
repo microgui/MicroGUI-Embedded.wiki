@@ -3,7 +3,7 @@
 
 # Documentation
 
-### [MicroGUI Core](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#microgui-core)
+<h3 href='https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#microgui-core'>MicroGUI Core</h3>
 
 * [Dependencies](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#core-dependencies)
 
