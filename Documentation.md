@@ -25,6 +25,7 @@ Have a look at the [code](https://github.com/microgui/MicroGUI-Embedded/blob/mai
 
 The MicroGUI Core is built to provide a simple interface for users of the library to graphics and on-screen objects. Events are a big part of this simple interface; it is the way for users of the library to know when an on-screen object has changed state/value. LVGL events are triggered when on-screen objects are clicked, and these events are later translated to MicroGUI events which are accessible from the user's main sketch. It is crucial that the `mgui_run()` function is inside the main loop for the user to receive triggered events as well as updating the GUI. It is also important that the user makes their code non-blocking so as not to interrupt and block the GUI.
 
+Whenever MicroGUI-Embedded is initialized with the `mgui_init()` function it is going to look for a GUI to render. This GUI will be parsed to extract height and width of it, so that the display drivers know how to initialize the screen properly. After initialization of the screen, the `mgui_init()` function proceeds to render the document. `mgui_render(char *document)` is the function for rendering GUI components based on a JSON string. If the GUI JSON contains a button, the rendering function will call the `mgui_render_button()` function and so on. Each function for rendering a specific object follows the same principles but differ a little bit between types due to LVGL implementations.
 
 
 ## MicroGUI Remote
