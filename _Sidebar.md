@@ -1,6 +1,6 @@
 # Home
 
-### [Introduction](https://github.com/microgui/MicroGUI-Embedded/wiki/Home#introduction)
+### [Introduction](https://github.com/microgui/MicroGUI-Embedded/wiki#introduction)
 
 # Documentation
 
