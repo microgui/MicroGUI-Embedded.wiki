@@ -1,4 +1,4 @@
-<h2>MicroGUI Core</h2>
+<h2 id='heading--microgui-core'>MicroGUI Core</h2>
 
 ### Core Dependencies
 
