@@ -19,9 +19,30 @@ For managing objects created when rendering a GUI with this library, [LinkedList
 ## MicroGUI Remote
 MicroGUI Remote is the extension that enables displays to be connected to WiFi networks and later monitored and controlled remotely. The code for MicroGUI Remote is found [here](https://github.com/microgui/MicroGUI-Embedded/blob/main/src/RemoteMicroGUI.cpp)
 
+### Features
+* Remote monitoring & control of GUI
+* Rendering remotely uploaded GUIs on the fly
+* Non-blocking WiFi handling
+* Automatic connection to known WiFi network
+* Custom light-weight captive portal for entering WiFi network credentials
+
 ### Remote Dependencies
 The [Arduino ESP32 Core](https://github.com/espressif/arduino-esp32) already includes many [libraries](https://github.com/espressif/arduino-esp32/tree/master/libraries) for Arduino compatibility.
 
 Beyond these, [ESPAsyncWebserver](https://github.com/me-no-dev/ESPAsyncWebServer) is utilized by MicroGUI-Embedded to handle WiFi traffic asynchronously.
 
 ### Remote Structure
+The Remote extension is built to be event-driven, meaning that the code executes upon events from different subsystems and there are no continuously running loop. The reason for this is to make it non-blocking for the MicroGUI Core. This yields code execution with virtually no interrupts from the Remote extension.
+
+### How does it work?
+Have a look at the [code](https://github.com/microgui/MicroGUI-Embedded/blob/main/src/RemoteMicroGUI.cpp) to get a proper picture of what is going on behind the scenes. However the basic principles is described as simply as possible below.
+
+Whenever the Remote extension is initialized with `mgui_remote_init()` it starts an AsyncWebServer, attaches handlers for the WebSocket route as well as the DNS server for the captive portal. Then it tries to look for WiFi network credentials stored in flash memory. If credentials are found it will immediately try to connect to this network. If connection is successful, the user is ready to use all features included in the Remote extension. However if unsuccessful, the ESP32 is set to AP (access point) mode which allows for connecting directly to it via another device (mobile phone or computer). Upon connection, the user is redirected to a captive portal where they can enter new WiFi network credentials. The display will then store and try to connect to this new WiFi network upon submitting the credentials. The ESP32 will not leave AP mode until it finds a known network, however when it does it will switch to station mode. After WiFi is completely set up, the Remote extension will handle disconnects and reconnections automatically.
+
+The Remote monitoring & control happens via WebSockets. It is assumed that these connections are from the MicroGUI web application always.
+
+Whenever a WebSocket client connects to the display and requests the GUI document, the display will send it in chunks (due to limits in the library). The display will then tell the client when the entire document has been sent and the client can then try to render the GUI. This is what happens in the MicroGUI web application.
+
+If the WebSocket client does not request the document, but rather tells the display that it wants to upload a new GUI, the display will start  listening for incoming string data. This string data is appended to a new document string since the GUI is sent in chunks from the client as well. After the entire new document is received, which the client tells the display, the display proceeds to try to render this new GUI.
+
+There is a sort of custom handshake system that happens when uploading a new GUI to a display. It works well for the MVP, however if more WebSocket features are added in the future, it might need to be redone.
