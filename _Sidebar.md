@@ -5,16 +5,16 @@
 
 ### [MicroGUI Core](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#core)
 
-#### [Dependencies](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#core-dependencies)
+* [Dependencies](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#core-dependencies)
 
-#### [Structure](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#core-structure)
+* [Structure](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#core-structure)
 
 
 ### [MicroGUI Remote](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#remote)
 
-#### [Dependencies](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#remote-dependencies)
+* [Dependencies](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#remote-dependencies)
 
-#### [Structure](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#remote-structure)
+* [Structure](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#remote-structure)
 
 
 # Guides
