@@ -3,7 +3,7 @@ MicroGUI-Embedded is currently built on the [Arduino ESP32 Core](https://github.
 
 ### Features
 * Easily render a GUI created with the MicroGUI web application
-* Provides a simple interface to GUI objects
+* Provides a touch interface to GUI objects
 * Allows for event-driven main sketch
 * Very little boilerplate code needed to get started
 
