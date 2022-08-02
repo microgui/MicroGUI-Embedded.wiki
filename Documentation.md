@@ -1,11 +1,11 @@
-<h2 id='heading--microgui-core'>MicroGUI Core</h2>
+## MicroGUI Core
 
 ### Core Dependencies
 
 ### Core Structure
 
 
-<h2>MicroGUI Remote</h2>
+## MicroGUI Remote
 
 ### Remote Dependencies
 
