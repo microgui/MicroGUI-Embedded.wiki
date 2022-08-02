@@ -3,17 +3,20 @@
 
 # Documentation
 
-## [Code](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#code)
+### [MicroGUI Core](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#core)
 
-### [Dependencies](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#dependencies)
+#### [Dependencies](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#core-dependencies)
 
-### [Structure](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#structure)
+#### [Structure](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#core-structure)
 
 
-## [Remote](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#remote)
+### [MicroGUI Remote](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#remote)
 
+#### [Dependencies](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#remote-dependencies)
+
+#### [Structure](https://github.com/microgui/MicroGUI-Embedded/wiki/Documentation#remote-structure)
 
 
 # Guides
 
-## [Adding components](https://github.com/microgui/MicroGUI-Embedded/wiki/Guides#adding-components)
+### [Adding components](https://github.com/microgui/MicroGUI-Embedded/wiki/Guides#adding-components)
