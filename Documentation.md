@@ -1,6 +1,13 @@
 ## MicroGUI Core
 MicroGUI-Embedded is currently built on the [Arduino ESP32 Core](https://github.com/espressif/arduino-esp32).This is because the display (WT32-SC01) used for development of the MicroGUI MVP (minimum viable product). The code for the MicroGUI Core is found [here](https://github.com/microgui/MicroGUI-Embedded/blob/main/src/MicroGUI.cpp)
 
+### Features
+* Easily render a GUI created with the MicroGUI web application
+* Provides a simple interface to GUI objects
+* Allows for event-driven main sketch
+* Very little boilerplate code needed to get started
+
+
 ### Core Dependencies
 The MicroGUI Core library is built with a few library dependencies to achieve its functionality.
 
