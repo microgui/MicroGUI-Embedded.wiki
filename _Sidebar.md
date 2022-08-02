@@ -20,4 +20,6 @@
 
 # Guides
 
+### [Contributing](https://github.com/microgui/MicroGUI-Embedded/wiki/Guides#contributing)
+
 ### [Adding components](https://github.com/microgui/MicroGUI-Embedded/wiki/Guides#adding-components)
