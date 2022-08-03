@@ -12,7 +12,6 @@ Don't forget to give the project a star! Thanks again!
 5. Open a Pull Request
 
 
-
 ## Adding components
 This guide explains how new components can be added to MicroGUI-Embedded. New components may be added to this library even though they are not implemented in the MicroGUI web application. However it is probably much easier if the new component is implemented in the web application already, so that you know what props the web application will include for that specific component.
 
@@ -105,10 +104,26 @@ Once you have completed all the steps above, your implementation should be compl
 
 ⚠️ As a good check for knowing that you have added all the necessary pieces of code for your component, search for "button" in your editor and look through all the search results. If you find your component in the near vicinity of all search results, you probably added your component correctly. If it does not work for some reason, take extra care looking at the API for your component. The LVGL documentation will have the answer to most of your questions!
 
-#### Step 8: Contribute! 🙌
+### Step 8: Contribute! 🙌
 If you have come this far and your implementation works, it would be truly amazing if you want to contribute to the MicroGUI-Embedded library. Follow the "[Contributing](#contributing)" guide to do this. Thanks!
 
 
-## Working with library source files
+## Styling components
+LVGL (the graphics library used by MicroGUI-Embedded) has extensive support for styling components. Currently, MicroGUI-Embedded does not make use of all features available but the most basic like setting color etc. What is missing (among other things) from this library is the ability to have different size buttons, checkboxes and switches which is a feature available in the web application.
 
-## Changing styling of components
+### Step 1: Find the component rendering function
+Go to the rendering function for the component that you want to edit the styling of. They are named `mgui_render_button()` for example and are located in the `MicroGUI.cpp` file.
+
+### Step 2: Look up LVGL documentation
+Since styling of components differ a bit depending on type, you need to look up your selected component's [LVGL documentation](https://docs.lvgl.io/8.2/widgets/index.html).
+
+### Step 3: Style the component
+Now it is time for you to style the component. Consider what properties are available in the web application and study the exported JSON to know how to extract certain styling properties. Have a look at the other rendering functions for inspiration on styling a component.
+
+### Step 4: Test, test and test...
+Test your new styling by uploading your code to the display until you are completely satisfied with the results. Make sure that your styling works for all possible cases.
+
+If you find testing by uploading too tedious of work you can try to set up a styling environment in the [LVGL simulator for PC](https://docs.lvgl.io/8.2/get-started/pc-simulator.html?highlight=simulator). It has not been used during early development of MicroGUI-Embedded, however you might find it useful.
+
+### Step 5: Contribute! 🙌
+If you have come this far and your implementation works, it would be truly amazing if you want to contribute to the MicroGUI-Embedded library. Follow the "[Contributing](#contributing)" guide to do this. Thanks!
